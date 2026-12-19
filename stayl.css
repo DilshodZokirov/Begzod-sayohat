@@ -1368,3 +1368,100 @@ body:not(.dark) .hero-card li span {
 body:not(.dark) .hero-card li::before {
     background: var(--accent);
 }
+
+/* Transparent glass effect for dark mode */
+body.dark {
+    --bg: #07111f;
+    --bg-deep: #0b1b2d;
+    --surface: rgba(13, 27, 45, 0.58);
+    --surface-strong: rgba(16, 34, 55, 0.68);
+    --text: #edf6ff;
+    --muted: #b4c5d8;
+    --border: rgba(190, 220, 255, 0.16);
+    --shadow: 0 20px 44px rgba(0, 0, 0, 0.22);
+    background: radial-gradient(ellipse at top left, #142b43 0%, #081321 52%, #050b13 100%);
+    color: var(--text);
+}
+
+body.dark .topbar,
+body.dark .hero,
+body.dark .about-section,
+body.dark .review-card,
+body.dark .mini-stats li,
+body.dark .benefit-item,
+body.dark .info-card,
+body.dark .contact-card,
+body.dark .testimonial-form textarea,
+body.dark .testimonial-form input,
+body.dark .testimonial-form select {
+    background: rgba(16, 34, 55, 0.48);
+    border: 1px solid rgba(190, 220, 255, 0.16);
+    backdrop-filter: blur(18px) saturate(135%);
+    -webkit-backdrop-filter: blur(18px) saturate(135%);
+    color: var(--text);
+}
+
+body.dark .topbar {
+    background: rgba(10, 22, 37, 0.52);
+}
+
+body.dark .hero {
+    background: linear-gradient(135deg, rgba(19, 43, 67, 0.58), rgba(10, 23, 39, 0.38));
+}
+
+body.dark .card {
+    background: rgba(13, 27, 45, 0.42);
+    border-color: rgba(190, 220, 255, 0.16);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .benefit-item,
+body.dark .mini-stats li {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+body.dark .modal-dialog,
+body.dark .auth-dialog {
+    background: rgba(10, 23, 39, 0.78);
+    color: var(--text);
+    border: 1px solid rgba(190, 220, 255, 0.2);
+    backdrop-filter: blur(24px) saturate(140%);
+    -webkit-backdrop-filter: blur(24px) saturate(140%);
+}
+
+body.dark .modal-overlay,
+body.dark .auth-overlay {
+    background: rgba(2, 7, 14, 0.62);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+body.dark .auth-form input,
+body.dark .testimonial-form textarea,
+body.dark .contact-form input,
+body.dark .contact-form textarea {
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    border-color: rgba(190, 220, 255, 0.18);
+}
+
+body.dark .auth-tab.active {
+    background: rgba(255, 255, 255, 0.12);
+    color: #9edcff;
+}
+
+body.dark .btn-secondary,
+body.dark .modal-btn.secondary,
+body.dark .modal-btn.accent,
+body.dark .footer-links a {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(190, 220, 255, 0.16);
+    color: var(--text);
+}
+
+body.dark .footer {
+    background: linear-gradient(135deg, rgba(15, 35, 58, 0.62), rgba(7, 17, 29, 0.48));
+    border: 1px solid rgba(190, 220, 255, 0.16);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
