@@ -111,4 +111,109 @@ body.dark #siteThemeToggle {
 @media (prefers-reduced-motion: reduce) {
   body, .theme-toggle, #siteThemeToggle { transition: none !important; }
 }
+
+/* Dark mode visual polish: balanced midnight glass */
+body.dark {
+  background:
+    radial-gradient(ellipse at 14% 8%, rgba(41, 100, 155, 0.24), transparent 42%),
+    radial-gradient(ellipse at 88% 38%, rgba(26, 120, 140, 0.13), transparent 38%),
+    linear-gradient(135deg, #081321 0%, #0c1b2d 48%, #07111e 100%) !important;
+}
+
+body.dark .page-shell {
+  isolation: isolate;
+}
+
+body.dark .topbar {
+  background: rgba(16, 31, 50, 0.62) !important;
+  border: 1px solid rgba(190, 220, 255, 0.14) !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+}
+
+body.dark .hero {
+  background:
+    linear-gradient(135deg, rgba(28, 53, 78, 0.76), rgba(13, 30, 49, 0.66)) !important;
+  border: 1px solid rgba(190, 220, 255, 0.17) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+  backdrop-filter: blur(24px) saturate(135%);
+  -webkit-backdrop-filter: blur(24px) saturate(135%);
+}
+
+body.dark .hero .eyebrow,
+body.dark .hero .hero-description,
+body.dark .hero h1 {
+  color: #f0f6ff !important;
+}
+
+body.dark .hero .hero-description {
+  color: #c0d0e2 !important;
+}
+
+body.dark .hero .btn-secondary {
+  background: rgba(220, 235, 255, 0.09) !important;
+  border: 1px solid rgba(220, 235, 255, 0.18) !important;
+  color: #edf5ff !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+body.dark .mini-stats li {
+  background: rgba(8, 20, 35, 0.42) !important;
+  border: 1px solid rgba(190, 220, 255, 0.13) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+body.dark .card,
+body.dark .review-card,
+body.dark .benefit-item,
+body.dark .contact-card {
+  background: rgba(17, 36, 57, 0.58) !important;
+  border: 1px solid rgba(190, 220, 255, 0.14) !important;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+}
+
+body.dark .hero-card {
+  background: linear-gradient(145deg, rgba(16, 43, 67, 0.86), rgba(18, 63, 86, 0.72)) !important;
+  border: 1px solid rgba(160, 220, 255, 0.2) !important;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+body.dark .footer {
+  background: linear-gradient(135deg, rgba(17, 38, 61, 0.7), rgba(8, 20, 34, 0.62)) !important;
+  border: 1px solid rgba(190, 220, 255, 0.14) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+body.dark .auth-dialog,
+body.dark .modal-dialog {
+  background: rgba(12, 27, 44, 0.9) !important;
+  border: 1px solid rgba(190, 220, 255, 0.18) !important;
+  color: #edf4ff !important;
+  backdrop-filter: blur(24px) saturate(135%);
+  -webkit-backdrop-filter: blur(24px) saturate(135%);
+}
+
+body.dark .auth-form input,
+body.dark .contact-form input,
+body.dark .contact-form textarea,
+body.dark .testimonial-form textarea {
+  background: rgba(5, 15, 27, 0.48) !important;
+  color: #edf4ff !important;
+  border-color: rgba(190, 220, 255, 0.18) !important;
+}
+
+body.dark .theme-toggle,
+body.dark #siteThemeToggle {
+  background: rgba(220, 235, 255, 0.1) !important;
+  border-color: rgba(190, 220, 255, 0.2) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
