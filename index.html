@@ -244,6 +244,45 @@
         </div>
     </div>
 
+    <!-- Sayohat manzili tafsilotlari oynasi -->
+    <div class="modal-overlay" id="placeModalOverlay" hidden>
+        <div class="modal-dialog" role="dialog"
+             aria-modal="true" aria-labelledby="modalTitle">
+
+            <button class="modal-close" id="modalClose"
+                    type="button" aria-label="Yopish">×</button>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <img class="modal-main-image"
+                         id="modalMainImage" src="" alt="">
+                    <div class="modal-thumbs" id="modalThumbs"></div>
+                </div>
+
+                <div class="modal-info">
+                    <p class="modal-label">Sayohat manzili</p>
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDescription"></p>
+
+                    <div class="modal-actions">
+                        <button class="modal-btn secondary"
+                                id="modalBack" type="button">
+                            Ortga qaytish
+                        </button>
+                        <button class="modal-btn primary"
+                                id="modalRoute" type="button">
+                            Marshrutni ko‘rish
+                        </button>
+                        <button class="modal-btn accent"
+                                id="modalTaxi" type="button">
+                            Yandex Go taksi chaqirish
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="account.js"></script>
     <script src="script.js"></script>
     <script src="theme.js"></script>
