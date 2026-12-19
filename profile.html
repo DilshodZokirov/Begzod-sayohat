@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaxsiy profil — my.tourist</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="account.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="brand">my.tourist</a>
+            <a href="kirish.html">Viloyat tanlash</a>
+            <a href="main.html">Joylarni ko‘rish</a>
+        </nav>
+
+        <section class="about" id="profileContent" hidden>
+            <div class="profile-heading">
+                <div>
+                    <h1 id="profileName">Shaxsiy profil</h1>
+                    <p id="profileEmail"></p>
+                </div>
+                <button class="hero-btn" id="logoutBtn" type="button">Hisobdan chiqish</button>
+            </div>
+            <div class="profile-actions">
+                <a class="hero-btn" href="kirish.html">Yangi yo‘nalish tanlash</a>
+                <a class="hero-btn secondary" href="main.html">Joylarni ko‘rish</a>
+            </div>
+        </section>
+
+        <section class="about" id="profileRequired" hidden>
+            <h1>Shaxsiy profil</h1>
+            <p>Profilingizdagi yo‘nalishlar va layklarni ko‘rish uchun avval tizimga kiring.</p>
+            <div class="profile-actions">
+                <a class="hero-btn" href="index.html?auth=login">Kirish</a>
+                <a class="hero-btn secondary" href="index.html?auth=register">Ro‘yxatdan o‘tish</a>
+            </div>
+        </section>
+
+        <section class="section" id="routesSection" hidden>
+            <h2>So‘nggi tanlangan yo‘nalishlar</h2>
+            <div class="profile-list" id="recentRoutes"></div>
+            <p class="profile-empty" id="emptyRoutes" hidden>Hozircha yo‘nalish tanlanmagan.</p>
+        </section>
+
+        <section class="section" id="favoritesSection" hidden>
+            <h2>Siz yoqtirgan joylar</h2>
+            <div class="profile-list" id="favoritePlaces"></div>
+            <p class="profile-empty" id="emptyFavorites" hidden>Hozircha layk bosilgan joylar yo‘q.</p>
+        </section>
+
+        <section class="section admin-panel" id="adminPanel" hidden>
+            <h2>Admin panel</h2>
+            <p>Ro‘yxatdan o‘tgan foydalanuvchilar: <strong id="adminUserCount">0</strong></p>
+            <h3>Foydalanuvchilar va botlar</h3>
+            <div class="admin-list" id="adminUsers"></div>
+            <div class="admin-setting">
+                <div>
+                    <strong>Izohlarni avtomatik tasdiqlash</strong>
+                    <p>Yangi izohlar moderatsiyadan o‘tmasdan saytda ko‘rinadi.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="autoApproveToggle">
+                    <span></span>
+                </label>
+            </div>
+            <h3>Moderatorga kelgan izohlar</h3>
+            <div class="admin-list" id="testimonialModeration"></div>
+            <p class="profile-empty" id="emptyModeration" hidden>Moderatorlik talab qiladigan izoh yo‘q.</p>
+        </section>
+    </main>
+</body>
+</html>

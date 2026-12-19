@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toshkent sayohati</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="account.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="main.html">bosh sahiva</a>
+            <a href="mehmonhonalar.html">mehmonhonalar</a>
+            <a href="bozorlar.html">bozor</a>
+            <a href="profile.html">Profil</a>
+            <div class="brand">my.tourist</div>
+            <div class="nav-actions">
+                <button class="ghost-btn"
+                    onclick="document.getElementById('joylar').scrollIntoView({behavior:'smooth'})">Joylarni
+                    ko‘rish</button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni o‘zgartirish">🌙</button>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-text">
+                <p class="tag">Toshkentda dam olish, taom va sayohat</p>
+                <h1>Toshkent — zamonaviy shahar, tarix, taom va quvonch bir joyda</h1>
+                <p>Toshkent O‘zbekistonning poytaxti bo‘lib, u yerda zamonaviy meʼmoriy yechimlar, tarixiy diqqatga
+                    sazovor joylar, ajoyib restoranlar va yashil parklar bir-biriga yaqin.</p>
+                <div class="hero-actions">
+                    <button class="hero-btn"
+                        onclick="document.getElementById('joylar').scrollIntoView({behavior:'smooth'})">Joylarni
+                        ko‘rish</button>
+                    <button class="hero-btn secondary"
+                        onclick="document.getElementById('planner').scrollIntoView({behavior:'smooth'})">Reja
+                        tuzish</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="about">
+            <h2>Toshkent haqida qisqacha</h2>
+            <p>Toshkent shahri keng xiyobonlari, sifatli mehmonxonalari, ko‘plab muzeylari, zamonaviy restoranlari va
+                noyob taomlari bilan mashhur. Bu yerda dam olish, ovqatlanish va sayr qilish uchun juda ko‘p
+                imkoniyatlar mavjud.</p>
+            <div class="stats">
+                <div class="stat-card">
+                    <strong class="counter" data-target="3" data-suffix="+">0</strong>
+                    <span>asosiy turkum</span>
+                </div>
+                <div class="stat-card">
+                    <strong class="counter" data-target="25">0</strong>
+                    <span>mashhur joy</span>
+                </div>
+                <div class="stat-card">
+                    <strong class="counter" data-target="4.9" data-decimals="1">0</strong>
+                    <span>o‘rtacha reyting</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Nima uchun Toshkentga tashrif buyurish kerak?</h2>
+            <div class="benefits">
+                
+                <div class="benefit-card">
+                    <img width="100%" src="https://www.norma.uz/img/bc/fb/4660fa453e468e663002e849a074.jpg" alt="Yashil bog‘lar va qulay parklar">
+                    <div class="benefit-card-content">
+                      <div class="benefit-icon">🌿</div>
+                      <p>Yashil bog‘lar va qulay parklar</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsvinPer9DvwatMsdsNqQOWYNXFJb7YIx4YOy-dl4TelzwBLgRkWb_BoU&s=10" alt="Mahalliy va xalqaro taomlar">
+                    <div class="benefit-card-content">
+                      <div class="benefit-icon">🍜</div>
+                      <p>Mahalliy va xalqaro taomlar</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROPssUxx4dlZ8ZUe70qizQNBtLu6U8Ckd2WKyyktalMiogT7Sf3wmcf1Jm&s=10" alt="Tez va qulay transport">
+                    <div class="benefit-card-content">
+                      <div class="benefit-icon">🚇</div>
+                      <p>Tez va qulay transport</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <img width="100%" src="https://storage.otpusk.uz/source/1/Xjb3tdNbGaxMPzmzHYloWtX8auFHNA_g.webp" alt="Tarixiy va zamonaviy joylar">
+                    <div class="benefit-card-content">
+                      <div class="benefit-icon">🏛️</div>
+                      <p>Tarixiy va zamonaviy joylar bir joyda</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="planner">
+            <h2>Sayohat rejasini tuzing</h2>
+            <div class="planner">
+                <div class="planner-controls">
+                    <label>
+                        <span>Kunlar soni</span>
+                        <select id="tripDays">
+                            <option value="1 kun">1 kun</option>
+                            <option value="2 kun">2 kun</option>
+                            <option value="3 kun">3 kun</option>
+                            <option value="4 kun">4 kun</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Uslub</span>
+                        <select id="tripStyle">
+                            <option value="oilaviy">Oilaviy</option>
+                            <option value="romantik">Romantik</option>
+                            <option value="madaniy">Madaniy</option>
+                            <option value="faol">Faol</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Budjetingiz (so‘m)</span>
+                        <input id="tripBudget" type="number" min="0" step="10000" inputmode="numeric"
+                            placeholder="Masalan: 500000" aria-label="Sayohat uchun budjet, so‘m">
+                    </label>
+                    <label>
+                        <span>Narx yo‘nalishi</span>
+                        <select id="tripPriceLevel">
+                            <option value="arzon">Arzon</option>
+                            <option value="ortacha" selected>O‘rtacha</option>
+                            <option value="qimmat">Qimmat</option>
+                        </select>
+                    </label>
+                    <button class="hero-btn planner-btn" id="planBtn">Reja yaratish</button>
+                </div>
+                <div class="planner-output" id="plannerOutput">
+                    1 kunlik oilaviy sayohat uchun Toshkent markazida dam olish, mahalliy taomlar va ko‘ngilochar sayr
+                    tavsiya etiladi.
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="joylar">
+            <div class="section-head">
+                <h2>Joylarni tanlang</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Hammasi</button>
+                    <button class="filter-btn" data-filter="dam">Dam olish</button>
+                    <button class="filter-btn" data-filter="ovqat">Ovqatlanish</button>
+                    <button class="filter-btn" data-filter="sayr">Aylanish</button>
+                    <button class="filter-btn" data-filter="sevimli">Sevimlilar</button>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Joy nomi yoki manzil bo‘yicha qidiring...">
+                <span id="resultCount">25 ta joy</span>
+            </div>
+
+            <div class="cards">
+                <article class="card" data-category="ovqat"
+                    data-search="chorsu ovqat bozori taomlar bozor t oshkent">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmrx-M-W8isf5XNeb0C_wZsgreV-2XlLiIjbvLanrluxZ_nNkdSlOx_Dg&s=10"
+                        alt="Chorsu ovqat bozori">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Chorsu ovqat bozori</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Ovqatlanish</div>
+                        <p>Mahalliy taomlar, tezkor ovqat va bozor muhitini his qilish uchun ajoyib joy.</p>
+                        <div class="location">📍 Chorsu yaqinida, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="tarnov restorani taomlar milliy ovqat t oshkent">
+                    <img src="https://avatars.mds.yandex.net/get-altay/14085323/2a00000198e10692df9a8b4282bd12abe55e/orig"
+                        alt="Tarnov restorani">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Tarnov restorani</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Ovqatlanish</div>
+                        <p>Yaxshi xizmat va xilma-xil taomlar bilan tanlov qilish mumkin.</p>
+                        <div class="location">📍 Yunusobod, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="shosh restorani uzbek taomlari t oshkent">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80"
+                        alt="Shosh restorani">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Shosh restorani</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Ovqatlanish</div>
+                        <p>O‘zbek taomlari va qulay muhit bilan mashhur joy.</p>
+                        <div class="location">📍 Abdulla Qodiri 15, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="mahalliy choyhona choy non t oshkent">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQloJKRQlwJth7rrFiqONLiwNqb7JMdUPMnqhUZkxG5JCozbACoHBYlctA&s=10"
+                        alt="Mahalliy choyhona">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Mahalliy choyhona</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Choy va non</div>
+                        <p>Mahalliy choyhona muhitida nafas olish va xushmuomala vaqt o‘tkazish mumkin.</p>
+                        <div class="location">📍 Eski shahar, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="rayhon milliy taomlari uzbek taomlari t oshkent">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/26/bb/75/91/caption.jpg?w=1200&h=1200&s=1"
+                        alt="Rayhon milliy taomlari">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Rayhon milliy taomlari</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.9 · Milliy taomlar</div>
+                        <p>An’anaviy o‘zbek taomlari va mazali xizmat bilan taqdim etiladi.</p>
+                        <div class="location">📍 Olmazor, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="kamolon milliy taomlari uzbek taomlari t oshkent">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYGcA8HwtUqIJE5mKp9s28ozutmxtmfGGhNzsdXuQAxgEomCf5EqPshkI&s=10"
+                        alt="Kamolon milliy taomlari">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Kamolon milliy taomlari</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Milliy taomlar</div>
+                        <p>Mahalliy taomlarni sinab ko‘rish va qulay muhitda dam olish mumkin.</p>
+                        <div class="location">📍 Mirobod, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="osh markazi plov lagmon taomlar t oshkent">
+                    <img src="https://dostavka-eda.com/images/places/2555/291602-pay_osh_markazi-684x520.jpg"
+                        alt="Osh markazi">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Osh markazi</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.9 · Osh va lag‘mon</div>
+                        <p>Plov, lag‘mon va boshqa mashhur taomlar uchun tanlovli joy.</p>
+                        <div class="location">📍 Mustaqillik maydoni, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="beshqozon taomlar restoran t oshkent">
+                    <img src="https://avatars.mds.yandex.net/get-altay/15417312/2a00000196e3a21193e903af943ff0c4eeba/L_height"
+                        alt="Beshqozon">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Beshqozon</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.6 · Ovqatlanish</div>
+                        <p>Doimiy mijozlar uchun qulay va mazali ovqatlar taklif etiladi.</p>
+                        <div class="location">📍 Chilonzor, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="gumma honim shirinliklar taomlar t oshkent">
+                    <img src="https://avatars.mds.yandex.net/get-altay/16136409/2a0000019a36e5071d6ec6148c3322a1dfaf/orig"
+                        alt="Gumma honim">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Gumma honim</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Shirinlik va taomlar</div>
+                        <p>Shirinliklar, choy va mazali taomlarla mashhur joy.</p>
+                        <div class="location">📍 Yakkasaroy, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="sayr"
+                    data-search="toshkent metropoliteni metro bekatlar transport sayr">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Tashkent_metro_map.svg"
+                        alt="Toshkent metropoliteni">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Toshkent metropoliteni</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Aylanish</div>
+                        <p>Shaharni tez va qulay ko‘rish uchun eng chiroyli metro bekatlari bo‘ylab sayohat.</p>
+                        <div class="location">📍 Markaziy bekatlar, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="sayr"
+                    data-search="tashkent city mall city mol savdo markazi sayr brendlar">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Minnikhanov_on_Vladimir_Putin%27s_state_visit_to_Uzbekistan_%282024-05-27%29_01.jpg"
+                        alt="Tashkent City Mall">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Tashkent City Mall</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.9 · Savdo va ko‘ngilochar</div>
+                        <p>Zamonaviy xaridlar, jahon brendlari va eng yirik kinoteatrga ega majmua.</p>
+                        <div class="location">📍 Botir Zokirov ko‘chasi, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="sayr"
+                    data-search="magic city park oilaviy sayr ko ngilochar favvora ertak">
+                    <img src="https://www.afisha.uz/uploads/media/2025/03/a6fb84d8c8996438d157cb8060439330.jpg"
+                        alt="Magic City">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Magic City</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Oila va ko‘ngilochar</div>
+                        <p>Ertaknamo me'morchilik, musiqiy favvora va oilaviy attraksionlar markazi.</p>
+                        <div class="location">📍 Bobur ko‘chasi, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="sayr"
+                    data-search="islom sivilizatsiyasi markazi madaniy tarixiy sayr hazrati imom">
+                    <img src="https://api.dunyo.info/public/uploads/files/1766384660706_9ijsob2864.webp"
+                        alt="Islom sivilizatsiyasi markazi">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Islom sivilizatsiyasi markazi</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.9 · Madaniy va tarixiy</div>
+                        <p>Boy madaniy meros, qadimiy qo‘lyozmalar va ulug‘vor sharqona meʼmorchilik.</p>
+                        <div class="location">📍 Qorasaroy ko‘chasi, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="sayr" data-search="galaba bogi memorial park xotira tinchlik">
+                    <img src="https://i.ytimg.com/vi/M0lqfs-qKyw/maxresdefault.jpg"
+                        alt="G'alaba bog'i">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>G'alaba bog'i</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Xotira va sayr</div>
+                        <p>Tarixiy harbiy muzey, xotira maydoni va sokin sayr xiyobonlari.</p>
+                        <div class="location">📍 Sag‘bon ko‘chasi, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="sayr"
+                    data-search="shahar boylab avtobusda sayohat double decker turistik sayr">
+                    <img src="https://cdn1.img.sputniknews.uz/img/07e9/05/0e/49346809_160:0:1120:960_1920x0_80_0_0_a1ce7b6d78d87cbf5aefe4b2e7cf8582.jpg"
+                        alt="Shahar bo'ylab avtobusda sayohat">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Shahar bo'ylab avtobusda sayohat</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Turistik sayr</div>
+                        <p>Ikki qavatli ochiq avtobusda Toshkentning diqqatga sazovor joylarini tomosha qiling.</p>
+                        <div class="location">📍 Amir Temur maydoni (boshlanish joyi), Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat" data-search="nargiza kafesi shirin taomlar non choy">
+                    <img src="https://avatars.mds.yandex.net/get-altay/1860543/2a0000016e40795f2ec2a32a525dbb80d0d0/L_height"
+                        alt="Nargiza kafesi">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Nargiza kafesi</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Kofe va desert</div>
+                        <p>Yumshoq muhit, mazali shirinliklar va yaxshi choy bilan mashhur.</p>
+                        <div class="location">📍 Yakkasaroy, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat" data-search="ozbek oshxonasi uzbek taomlari plov lagmon">
+                    <img src="https://zira.uz/wp-content/uploads/2019/10/sup-s-nutom-1024x683.jpg"
+                        alt="O‘zbek oshxonasi">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>O‘zbek oshxonasi</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.9 · Mahalliy taomlar</div>
+                        <p>Plov, lag‘mon va boshqa an’anaviy taomlar bilan zavqlanish mumkin.</p>
+                        <div class="location">📍 Mirzo Ulug‘bek, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="ovqat"
+                    data-search="bukhara taomlari nafis restoran uzbek milliy taomlar">
+    
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzhVyAe0T8BZ-T0c2AMOUn79GBax4_F2HYg4NKR6LKNKPc5npdZqEb44c&s=10"
+                        alt="Bukhara taomlari">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Bukhara taomlari</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Restoran va taomlar</div>
+                        <p>Ona taomlar, ziyorat uchun qulay muhit va mazali xizmat.</p>
+                        <div class="location">📍 Bunyodkor, Toshkent</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="chorvoq dam olish yashil maydon tabiat sayr">
+                    <img src="https://anons-backend.alex-its.uz/storage/photos/shares/uploads/2021/06/08/chorvoq-oromgohi_jIXdXLJ.png"
+                        alt="Chorvoq">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Chorvoq</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Mashhur dam olish</div>
+                        <p>Yashil muhit, tinch sayr va yaxshi havo uchun ajoyib dam olish joyi.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="humson dam olish park sayr oilaviy joy">
+                    <img src="https://r-express.ru/imagecache/822_400/2939/20.png"
+                        alt="Humson">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Humson</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.6 · Oilaviy dam olish</div>
+                        <p>Yengil sayr va ochiq havoda dam olish uchun ajoyib maskan.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="bochka dam olish ko ngilochar joy park">
+                    <img src="https://avatars.mds.yandex.net/get-altay/4824927/2a000001810562cff937d654314ef8b9ca6a/orig"
+                        alt="Bochka">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Bochka</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.5 · Tinch dam olish</div>
+                        <p>Mahalliy muhitda dam olish va suratga olish uchun yoqimli joy.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="yusuv hona dam olish tarixiy joy sayr">
+                    <img src="https://frankfurt.apollo.olxcdn.com/v1/files/lr6npdnyqlbb-UZ/image;s=1000x700"
+                        alt="Yusuv hona">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Yusuv hona</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Tarixiy dam olish</div>
+                        <p>Tarixiy muhit va qulay sayr uchun ajoyib dam olish maskani.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="chinor kent dam olish yashil park sayr">
+                    <img src="https://avatars.mds.yandex.net/get-altay/217470/2a00000184e83f71380900446df4e7961df5/XXL_height"
+                        alt="Chinor kent">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Chinor kent</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.8 · Yashil dam olish</div>
+                        <p>Chinor daraxtlari orasida tinch va qulay dam olish imkoniyati.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="piramida dam olish sayr zamonaviy joy">
+                    <img src="https://anons-backend.alex-its.uz/storage/photos/shares/uploads/2021/06/08/chorvoq-oromgohi_jIXdXLJ.png"
+                        alt="Piramida">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Piramida</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.7 · Ko‘ngilochar dam olish</div>
+                        <p>Yangi va qiziqarli muhitda dam olish va suratga olish imkoniyati.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+
+                <article class="card" data-category="dam" data-search="akvapark dam olish suvli joy family">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/ab/4e/05/main-photo.jpg?w=1200"
+                        alt="Akvapark">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Akvapark</h3>
+                            <button class="favorite-btn" aria-label="Sevimli">♡</button>
+                        </div>
+                        <div class="meta">⭐ 4.9 · Suv va dam olish</div>
+                        <p>Suvda vaqt o‘tkazish, chill out va oilaviy dam olish uchun ajoyib joy.</p>
+                        <div class="location">📍 Toshkent, O‘zbekiston</div>
+                        <button class="details-btn">View details</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Tavsiya etilgan yo‘nalishlar</h2>
+            <div class="tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="day">Kunlik</button>
+                    <button class="tab-btn" data-tab="night">Tungi</button>
+                    <button class="tab-btn" data-tab="family">Oilaviy</button>
+                </div>
+                <div class="tab-panel active" id="day">
+                    <div class="recommendation-cards">
+                        <article class="recommendation-card">
+                            <h3>Teleminoraga chiqish</h3>
+                            <p>09:00 — Teleminoraga chiqib, shahar manzarasini tomosha qiling va yaqin kafe-da nonushta qiling.</p>
+                        </article>
+                        <article class="recommendation-card">
+                            <h3>Bog‘da sayr</h3>
+                            <p>15:00 — Yashil bog‘lar bo‘ylab sayr qilinadi, tabiat va dam olish uchun ideal.</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="tab-panel" id="night">
+                    <div class="recommendation-cards">
+                        <article class="recommendation-card">
+                            <h3>Shahar manzarasi</h3>
+                            <p>20:00 — tungi yorug‘liklar ostida shaharni tomosha qilish va romantik foto-sessiya.</p>
+                        </article>
+                        <article class="recommendation-card">
+                            <h3>Kechki ovqat</h3>
+                            <p>22:00 — sevimli restoranda mahalliy taomlardan bahramand bo‘ling.</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="tab-panel" id="family">
+                    <div class="recommendation-cards">
+                        <article class="recommendation-card">
+                            <h3>Park va attraksionlar</h3>
+                            <p>10:00 — oilaviy bog‘ va bolalar maydonchasida dam oling, quvnoq vaqt o‘tkazing.</p>
+                        </article>
+                        <article class="recommendation-card">
+                            <h3>Restoran va qaytish</h3>
+                            <p>13:00 — restoranda tushlik, 18:00 — oilaviy yo‘lga qaytish.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <section class="section">
+            <h2>Tez-tez so‘raladigan savollar</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <button class="faq-question">Toshkentga qaysi oyda borish yaxshi?</button>
+                    <div class="faq-answer">Baland mavsum aprel-may va sentabr-oktabr oylarida bo‘ladi.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Transport qulaymi?</button>
+                    <div class="faq-answer">Ha, metro, taksi va avtobuslar yaxshi xizmat ko‘rsatadi.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Bola bilan borish mumkinmi?</button>
+                    <div class="faq-answer">Albatta, parklar, bog‘lar va ko‘ngilochar joylar oilaviy sayohat uchun mos.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="modal-overlay" id="placeModalOverlay" hidden>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="Yopish">×</button>
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <img class="modal-main-image" id="modalMainImage" src="" alt="">
+                    <div class="modal-thumbs" id="modalThumbs"></div>
+                </div>
+                <div class="modal-info">
+                    <p class="modal-label">Sayohat manzili</p>
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDescription"></p>
+                    <div class="modal-actions">
+                        <button class="modal-btn secondary" id="modalBack">Ortga qaytish</button>
+                        <button class="modal-btn primary" id="modalRoute">Marshrutni ko‘rish</button>
+                        <button class="modal-btn accent" id="modalTaxi" type="button">Yandex Go taksi chaqirish</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

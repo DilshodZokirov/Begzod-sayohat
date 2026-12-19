@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="main.html">bosh sahiva</a>
+            <a href="mehmonhonalar.html">mehmonhonalar</a>
+            <a href="bozorlar.html">bozor</a>
+            <div class="brand">my.tourist</div>
+            <div class="nav-actions">
+
+                <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni o‘zgartirish">🌙</button>
+            </div>
+        </nav>
+        
+         <header class="hero">
+            <div class="hero-text">
+                <p class="tag">Toshkentda dam olish, taom va sayohat</p>
+                <h1>Toshkent — zamonaviy shahar, tarix, taom va quvonch bir joyda</h1>
+                <p>Toshkent O‘zbekistonning poytaxti bo‘lib, u yerda zamonaviy meʼmoriy yechimlar, tarixiy diqqatga
+                    sazovor joylar, ajoyib restoranlar va yashil parklar bir-biriga yaqin.</p>
+                <div class="hero-actions">
+                    <button class="hero-btn"
+                        onclick="document.getElementById('joylar').scrollIntoView({behavior:'smooth'})">mehmonhonalar ni korish</button>
+                    <button class="hero-btn secondary"
+                        onclick="document.getElementById('planner').scrollIntoView({behavior:'smooth'})">Reja
+                        tuzish</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="section" id="planner">
+            <h2>Sayohat rejasini tuzing</h2>
+            <div class="planner">
+                <div class="planner-controls">
+                    <label>
+                        <span>Kunlar soni</span>
+                        <select id="tripDays">
+                            <option value="1 kun">1 kun</option>
+                            <option value="2 kun">2 kun</option>
+                            <option value="3 kun">3 kun</option>
+                            <option value="4 kun">4 kun</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Uslub</span>
+                        <select id="tripStyle">
+                            <option value="oilaviy">Oilaviy</option>
+                            <option value="romantik">Romantik</option>
+                            <option value="madaniy">Madaniy</option>
+                            <option value="faol">Faol</option>
+                        </select>
+                    </label>
+                    <button class="hero-btn planner-btn" id="planBtn">Reja yaratish</button>
+                </div>
+                <div class="planner-output" id="plannerOutput">
+                    1 kunlik oilaviy sayohat uchun Toshkent markazida dam olish, mahalliy taomlar va ko‘ngilochar sayr
+                    tavsiya etiladi.
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-heading-row">
+                <h2>Toshkentdagi bozorlar Kiеym-kechak va oziq-ovqat bozorlari.</h2>
+            </div>
+            <div class="market-group">
+                <h3>Kiyim-kechak</h3>
+                <div class="hotel-recommendations">
+                    <article class="hotel-card">
+                        <img src="https://aniq.uz/photos/news/zvKNHQwKYoDtVVe.jpeg" alt="Samarqand Darvoza bozori">
+                        <div class="hotel-card-body">
+                            <h3>Samarqand Darvoza</h3>
+                            <p>Kiyim-kechak va tekstil mahsulotlari uchun Toshkentning eng katta va mashhur bozori.</p>
+                            <div class="hotel-actions">
+                                <a class="hotel-btn secondary" href="https://www.google.com/maps/dir/?api=1&destination=Samarqand+Darvoza+Bozori" target="_blank" rel="noreferrer">Marshrut</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="hotel-card">
+                        <img src="https://visit-admin.tashkent.uz/images/attraction/4a396811-88df-4a84-b18e-d75e0eaa72b5.jpg" alt="Alay bozori kiyimlari">
+                        <div class="hotel-card-body">
+                            <h3>Alay bozori</h3>
+                            <p>Keng kiyim-kechak tanlovi, qulay narxlar va mahalliy dizaynli liboslar bilan mashhur.</p>
+                            <div class="hotel-actions">
+                                <a class="hotel-btn secondary" href="https://www.google.com/maps/dir/?api=1&destination=Alay+Bozori+Tashkent" target="_blank" rel="noreferrer">Marshrut</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="hotel-card">
+                        <img src="https://media-cdn.tripadvisor.com/media/photo-s/07/61/38/50/dress-up-uzbek-style.jpg" alt="Chorsu kiyim bozori">
+                        <div class="hotel-card-body">
+                            <h3>Chorsu kiyim bozori</h3>
+                            <p>O‘zbek an'analariga mos liboslar, matolar va kiyim-kechak buyumlari mavjud bo‘lgan bozor.</p>
+                            <div class="hotel-actions">
+                                <a class="hotel-btn secondary" href="https://www.google.com/maps/dir/?api=1&destination=Chorsu+Bozori+Tashkent" target="_blank" rel="noreferrer">Marshrut</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="market-group">
+                <h3>Oziq-ovqat bozorlari</h3>
+                <div class="hotel-recommendations">
+                    <article class="hotel-card">
+                        <img src="https://www.gazeta.uz/sp/30897748/img/tild3030-3361-4661-a538-383736353335___mg_2530.jpg" alt="Chorsu oziq-ovqat bozori">
+                        <div class="hotel-card-body">
+                            <h3>Chorsu oziq-ovqat bozori</h3>
+                            <p>Mahalliy mahsulotlar, meva, sabzavot va milliy taomlar uchun eng yaxshi manzillardan biri.</p>
+                            <div class="hotel-actions">
+                                <a class="hotel-btn secondary" href="https://www.google.com/maps/dir/?api=1&destination=Chorsu+Bozori+Food+Market" target="_blank" rel="noreferrer">Marshrut</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="hotel-card">
+                        <img src="https://avatars.mds.yandex.net/get-altay/938969/2a00000160d5568c885ff34b7a07229608aa/orig" alt="Eski shahar bozori">
+                        <div class="hotel-card-body">
+                            <h3>Eski shahar bozori</h3>
+                            <p>Toshkentning tarixiy qismida joylashgan, oziq-ovqat va milliy taomlar uchun ajoyib joy.</p>
+                            <div class="hotel-actions">
+                                <a class="hotel-btn secondary" href="https://www.google.com/maps/dir/?api=1&destination=Eski+Shahar+Bozori+Tashkent" target="_blank" rel="noreferrer">Marshrut</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="hotel-card">
+                        <img src="https://avatars.mds.yandex.net/get-altay/16823151/2a00000198adc5e7c0f79f6eeee88a1d76b0/M_height" alt="Yunusobod oziq-ovqat bozori">
+                        <div class="hotel-card-body">
+                            <h3>Yunusobod oziq-ovqat bozori</h3>
+                            <p>Mahalliy oziq-ovqat mahsulotlari, go‘sht, pishloq va yangi sabzavotlar bilan to‘la bozor.</p>
+                            <div class="hotel-actions">
+                                <a class="hotel-btn secondary" href="https://www.google.com/maps/dir/?api=1&destination=Yunusobod+Food+Market+Tashkent" target="_blank" rel="noreferrer">Marshrut</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+         <section class="section">
+            <h2>Tez-tez so‘raladigan savollar</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <button class="faq-question">Toshkentga qaysi oyda borish yaxshi?</button>
+                    <div class="faq-answer">Baland mavsum aprel-may va sentabr-oktabr oylarida bo‘ladi.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Transport qulaymi?</button>
+                    <div class="faq-answer">Ha, metro, taksi va avtobuslar yaxshi xizmat ko‘rsatadi.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Bola bilan borish mumkinmi?</button>
+                    <div class="faq-answer">Albatta, parklar, bog‘lar va ko‘ngilochar joylar oilaviy sayohat uchun mos.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

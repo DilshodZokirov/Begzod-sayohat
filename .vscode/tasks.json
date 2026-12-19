@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Validate Sayohat backend",
+			"type": "shell",
+			"command": "& 'c:\\Users\\Wind_11\\Desktop\\sayohat.uz\\.venv\\Scripts\\python.exe' -m py_compile server.py; if ($LASTEXITCODE -eq 0) { & 'c:\\Users\\Wind_11\\Desktop\\sayohat.uz\\.venv\\Scripts\\python.exe' -c \"import server; server.init_db(); print('SQLite schema OK')\" }",
+			"isBackground": false
+		}
+	]
+}

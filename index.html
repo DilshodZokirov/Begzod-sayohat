@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my.tourist — O'zbekiston bo'ylab sayohat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="stayl.css">
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+</head>
+
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <img class="site-logo" src="logo.jpg" alt="my.tourist logotipi">
+            <a href="#" class="brand">
+                my<span>.tourist</span>
+            </a>
+            <nav class="nav-links" aria-label="Asosiy navigatsiya">
+                <a href="#about">Biz haqimizda</a>
+                <a href="#destinations">Manzillar</a>
+                <a href="./boglanish.html">Bog'lanish</a>
+                <button type="button" class="auth-button" id="authOpenBtn">Ro'yxatdan o'tish</button>
+                <button type="button" class="auth-button" id="authLoginBtn">Kirish</button>
+                <button type="button" class="auth-button auth-user" id="authUserBtn" hidden></button>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-text">
+                    <p class="eyebrow">O'zbekiston bo'ylab qulay sayohatlar</p>
+                    <h1>O'zingizga mos, chiroyli va unutilmas sayohatni tanlang.</h1>
+                    <p class="hero-description">
+                        Samarqand, Buxoro, Xiva, Shahrisabz va Orol dengizi kabi ajoyib joylarga – qulay marshrutlar,
+                        tajribali gidlar va siz uchun tayyorlangan dam olish rejalari bilan.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="kirish.html" class="btn btn-primary">Sayohatni boshlash</a>
+                        <a href="#destinations" class="btn btn-secondary">Manzillarni ko'rish</a>
+                    </div>
+
+                    <ul class="mini-stats" aria-label="Sayohat statistikalari">
+                        <li>
+                            <strong>12+</strong>
+                            <span>yillik tajriba</span>
+                        </li>
+                        <li>
+                            <strong>1500+</strong>
+                            <span>mamnun sayohatchi</span>
+                        </li>
+                        <li>
+                            <strong>4.9/5</strong>
+                            <span>mijozlar reytingi</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero-card" id="heroCard" role="button" tabindex="0"
+                    aria-label="Taklifni o'zgartirish uchun bosing">
+                    <p class="card-label" id="heroCardLabel">Bugungi taklif</p>
+                    <h3 id="heroCardTitle">Orol dengizi</h3>
+                    <ul id="heroCardList">
+                        <li>3 kunlik yo'lovchi komforti</li>
+                        <li>Har kuni yangi manzil</li>
+                        <li>24/7 qo'llab-quvvatlash</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="destinations" class="destinations">
+                <div class="section-heading">
+                    <p class="eyebrow eyebrow-alt">Mashhur manzillar</p>
+                    <h2>Har bir joyda yangi sarguzasht kutadi</h2>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card info-card" tabindex="0" data-title="Samarqand"
+                        data-description="Samarqand — O'zbekistonning qadimiy va eng chiroyli shaharlardan biri. Registon, Gur-Emir va ko'plab tarixiy diqqatga sazovor joylar bu yerda joylashgan."
+                        data-images="https://avatars.mds.yandex.net/i?id=251cffef536c15be30100346d43d75e8ed9d52d0-11370034-images-thumbs&n=13,https://images.unsplash.com/photo-1577083552431-6e5fd67b7411?auto=format&fit=crop&w=1200&q=80,https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1200&q=80"
+                        data-route="Samarqand O'zbekiston" data-taxi="+998901234567">
+                        <img src="https://avatars.mds.yandex.net/i?id=251cffef536c15be30100346d43d75e8ed9d52d0-11370034-images-thumbs&n=13"
+                            alt="Samarqand">
+                        <div class="card-content">
+                            <span class="tag-card">Tarixiy</span>
+                            <h3>Samarqand</h3>
+                            <p>Registon va eski ko'chalar bilan ajoyib sayohat.</p>
+                        </div>
+                    </article>
+
+                    <article class="card info-card" tabindex="0" data-title="Xiva"
+                        data-description="Xiva — tarixiy qal’a va ko’kalamzor atroflari bilan ajralib turuvchi, go’zal va tinch sayohat maskani."
+                        data-images="https://resize.tripster.ru/dOdbyhsrvlg7riwCBNEQxP73Xvc=/fit-in/1200x1000/filters:no_upscale()/https://cdn.tripster.ru/photos/23dea72a-6a3c-44fc-a5d6-b7e8f0a874d0.png,https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80,https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80"
+                        data-route="Xiva O'zbekiston" data-taxi="+998901234567">
+                        <img src="https://resize.tripster.ru/dOdbyhsrvlg7riwCBNEQxP73Xvc=/fit-in/1200x1000/filters:no_upscale()/https://cdn.tripster.ru/photos/23dea72a-6a3c-44fc-a5d6-b7e8f0a874d0.png"
+                            alt="Xiva">
+                        <div class="card-content">
+                            <span class="tag-card">Qadimiy</span>
+                            <h3>Xiva</h3>
+                            <p>Qadimiy qal’a va mehmondo‘stlik hissi.</p>
+                        </div>
+                    </article>
+
+                    <article class="card info-card" tabindex="0" data-title="Buxoro"
+                        data-description="Buxoro — madaniyat va an’analar markazi bo’lib, minora, masjid va bazarlar bilan ajoyib ko‘rinishga ega."
+                        data-images="https://eurasia.travel/wp-content/uploads/2024/07/Kalyan-Minaret-3.jpg,https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1200&q=80,https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=80"
+                        data-route="Buxoro O'zbekiston" data-taxi="+998901234567">
+                        <img src="https://eurasia.travel/wp-content/uploads/2024/07/Kalyan-Minaret-3.jpg" alt="Buxoro">
+                        <div class="card-content">
+                            <span class="tag-card">Madaniyat</span>
+                            <h3>Buxoro</h3>
+                            <p>Eski bazarlar va ajoyib tarixiy binolar.</p>
+                        </div>
+                    </article>
+
+                    <article class="card info-card" tabindex="0" data-title="Shahrisabz"
+                        data-description="Shahrisabz — tabiati va qadimiy merosiga ega bo'lgan yangi sarguzasht uchun ajoyib joy."
+                        data-images="https://www.onetwotrip.com/ru/blog/wp-content/uploads/2024/04/6-1.jpg,https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80,https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80"
+                        data-route="Shahrisabz O'zbekiston" data-taxi="+998901234567">
+                        <img src="https://www.onetwotrip.com/ru/blog/wp-content/uploads/2024/04/6-1.jpg"
+                            alt="Shahrisabz">
+                        <div class="card-content">
+                            <span class="tag-card">Tabiat</span>
+                            <h3>Shahrisabz</h3>
+                            <p>Ko‘k osmon va tarixiy manzaralar uyg‘unligi.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="about" class="about-section">
+                <div class="about-copy">
+                    <p class="eyebrow">Nima uchun biz?</p>
+                    <h2>Sayohat har doim yaxshi reja va ishonch bilan boshlanadi.</h2>
+                    <p>
+                        Biz siz uchun yo‘lingizni qulay, xavfsiz va zafarli qilishga yordam beramiz: barcha marshrutlar,
+                        mehmonxona tanlash, ekskursiya va transport xizmatlari bir joyda.
+                    </p>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <span>01</span>
+                        <h3>Qulay marshrut</h3>
+                        <p>Har bir yo'lovchi uchun eng yaxshi va eng qulay reja.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span>02</span>
+                        <h3>Tezkor xizmat</h3>
+                        <p>Har bir savolga tez javob va professional yondashuv.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span>03</span>
+                        <h3>Qulay narx</h3>
+                        <p>Sifatni yodda tutib, yetarli arzon tanlovlar taklif etamiz.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="testimonials">
+                <div class="section-heading center">
+                    <p class="eyebrow eyebrow-alt">Mijoz fikrlari</p>
+                    <h2>Sayohatchilarimizning xotiralari</h2>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <p>“Bu sayohat meni juda xursand qildi. Hamma narsa qulay va chiroyli edi.”</p>
+                        <h4>— Nilufar</h4>
+                    </div>
+                    
+                    <div class="review-card">
+                        <p>“Marshrutlar juda mos keladi, har bir manzil o'ziga xos va go'zal.”</p>
+                        <h4>— Jamshid</h4>
+                    </div>
+                    <div class="review-card">
+                        <p>“Tashrif buyurgan joylar bilan juda qoniqdim. Ketishimni yana xohlardim.”</p>
+                        <h4>— Dildora</h4>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="contact" class="footer">
+            <div class="footer-content">
+                <div>
+                    <h3>Biz bilan bog'laning</h3>
+                    <p>Sayohat takliflari yoki savollar uchun xabar qoldiring.</p>
+                </div>
+                <a href="./boglanish.html" class="footer-link">Yuborish sahifasi</a>
+            </div>
+        </footer>
+    </div>
+
+    <div class="auth-overlay" id="authOverlay" hidden>
+        <div class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+            <button type="button" class="auth-close" id="authCloseBtn" aria-label="Yopish">&times;</button>
+
+            <div class="auth-tabs" role="tablist" aria-label="Hisob">
+                <button type="button" class="auth-tab active" id="registerTab" data-auth-mode="register"
+                    role="tab" aria-selected="true">Ro'yxatdan o'tish</button>
+                <button type="button" class="auth-tab" id="loginTab" data-auth-mode="login"
+                    role="tab" aria-selected="false">Kirish</button>
+            </div>
+
+            <h2 id="authTitle">Sayohatchi akkauntini yarating</h2>
+
+            <form id="registerForm" class="auth-form" novalidate>
+                <label for="registerName">Ism familiya</label>
+                <input id="registerName" name="name" type="text" autocomplete="name" placeholder="Masalan: Aziza Karimova"
+                    minlength="2" required>
+
+                <label for="registerEmail">Email</label>
+                <input id="registerEmail" name="email" type="email" autocomplete="email"
+                    placeholder="siz@example.com" required>
+
+                <label for="registerPassword">Parol</label>
+                <input id="registerPassword" name="password" type="password" autocomplete="new-password"
+                    placeholder="Kamida 6 belgi" minlength="6" required>
+
+                <label for="registerPasswordConfirm">Parolni qayta kiriting</label>
+                <input id="registerPasswordConfirm" name="passwordConfirm" type="password"
+                    autocomplete="new-password" placeholder="Parolni takrorlang" minlength="6" required>
+
+                <p class="auth-message" id="registerMessage" aria-live="polite"></p>
+                <button type="submit" class="auth-submit">Ro'yxatdan o'tish</button>
+            </form>
+
+            <form id="loginForm" class="auth-form" hidden novalidate>
+                <label for="loginEmail">Email</label>
+                <input id="loginEmail" name="email" type="email" autocomplete="email"
+                    placeholder="siz@example.com" required>
+
+                <label for="loginPassword">Parol</label>
+                <input id="loginPassword" name="password" type="password" autocomplete="current-password"
+                    placeholder="Parolingiz" required>
+
+                <p class="auth-message" id="loginMessage" aria-live="polite"></p>
+                <button type="submit" class="auth-submit">Kirish</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="account.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

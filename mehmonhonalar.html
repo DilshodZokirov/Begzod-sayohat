@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="main.html">bosh sahiva</a>
+            <a href="mehmonhonalar.html">mehmonhonalar</a>
+            <a href="bozorlar.html">bozor</a>
+            <div class="brand">my.tourist</div>
+            <div class="nav-actions">
+
+                <button class="theme-toggle" id="themeToggle" aria-label="Mavzuni o‘zgartirish">🌙</button>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-text">
+                <p class="tag">Toshkentda dam olish, taom va sayohat</p>
+                <h1>Toshkent — zamonaviy shahar, tarix, taom va quvonch bir joyda</h1>
+                <p>Toshkent O‘zbekistonning poytaxti bo‘lib, u yerda zamonaviy meʼmoriy yechimlar, tarixiy diqqatga
+                    sazovor joylar, ajoyib restoranlar va yashil parklar bir-biriga yaqin.</p>
+                <div class="hero-actions">
+                    <button class="hero-btn"
+                        onclick="document.getElementById('joylar').scrollIntoView({behavior:'smooth'})">mehmonhonalar ni
+                        korish</button>
+                    <button class="hero-btn secondary"
+                        onclick="document.getElementById('planner').scrollIntoView({behavior:'smooth'})">Reja
+                        tuzish</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="section" id="planner">
+            <h2>Sayohat rejasini tuzing</h2>
+            <div class="planner">
+                <div class="planner-controls">
+                    <label>
+                        <span>Kunlar soni</span>
+                        <select id="tripDays">
+                            <option value="1 kun">1 kun</option>
+                            <option value="2 kun">2 kun</option>
+                            <option value="3 kun">3 kun</option>
+                            <option value="4 kun">4 kun</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Uslub</span>
+                        <select id="tripStyle">
+                            <option value="oilaviy">Oilaviy</option>
+                            <option value="romantik">Romantik</option>
+                            <option value="madaniy">Madaniy</option>
+                            <option value="faol">Faol</option>
+                        </select>
+                    </label>
+                    <button class="hero-btn planner-btn" id="planBtn">Reja yaratish</button>
+                </div>
+                <div class="planner-output" id="plannerOutput">
+                    1 kunlik oilaviy sayohat uchun Toshkent markazida dam olish, mahalliy taomlar va ko‘ngilochar sayr
+                    tavsiya etiladi.
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Toshkentdagi eng yaxshi mehmonxonalar</h2>
+            <div class="hotel-recommendations">
+                <article class="hotel-card">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/5f/d2/4a/caption.jpg?w=1200&h=1200&s=1"
+                        alt="City Palace Hotel">
+                    <div class="hotel-card-body">
+                        <h3>City Palace Hotel</h3>
+                        <p>Markaziy joylashuv, zamonaviy xonalar va qulay restoran bilan.</p>
+                        <div class="hotel-actions">
+                            <a class="hotel-btn primary" href="https://www.youtube.com/watch?v=kJNqf1WN06E"
+                                target="_blank" rel="noreferrer">Video ko‘rish</a>
+                            <a class="hotel-btn secondary"
+                                href="https://www.google.com/maps/dir/?api=1&destination=City+Palace+Hotel+Tashkent"
+                                target="_blank" rel="noreferrer">Marshrut</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="hotel-card">
+                    <img src="https://www.gazeta.uz/media/img/2021/08/glHvse16278985781076_l.jpg"
+                        alt="Hyatt Regency Tashkent">
+                    <div class="hotel-card-body">
+                        <h3>Hyatt Regency Tashkent</h3>
+                        <p>Toshkent markazida joylashgan, xalqaro xizmat va qulay joylashuv bilan mashhur mehmonxona.
+                        </p>
+                        <div class="hotel-actions">
+                            <a class="hotel-btn primary" href="https://www.youtube.com/watch?v=CEzcaQ6YT7E"
+                                target="_blank" rel="noreferrer">Video ko‘rish</a>
+                            <a class="hotel-btn secondary"
+                                href="https://www.google.com/maps/dir/?api=1&destination=Hyatt+Regency+Tashkent"
+                                target="_blank" rel="noreferrer">Marshrut</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="hotel-card">
+                    <img src="https://lottehotel-tashkent.uz/img/377db1f2196ea56e.webp"
+                        alt="Lotte City Hotel Tashkent Palace">
+                    <div class="hotel-card-body">
+                        <h3>Lotte City Hotel Tashkent Palace</h3>
+                        <p>Toshkent markazida joylashgan, zamonaviy xonalar va shinam xizmat bilan mashhur mehmonxona.
+                        </p>
+                        <div class="hotel-actions">
+                            <a class="hotel-btn primary" href="https://www.youtube.com/watch?v=Xh6gH9eplq0"
+                                target="_blank" rel="noreferrer">Video ko‘rish</a>
+                            <a class="hotel-btn secondary"
+                                href="https://www.google.com/maps/dir/?api=1&destination=Lotte+City+Hotel+Tashkent+Palace"
+                                target="_blank" rel="noreferrer">Marshrut</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Tez-tez so‘raladigan savollar</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <button class="faq-question">Toshkentga qaysi oyda borish yaxshi?</button>
+                    <div class="faq-answer">Baland mavsum aprel-may va sentabr-oktabr oylarida bo‘ladi.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Transport qulaymi?</button>
+                    <div class="faq-answer">Ha, metro, taksi va avtobuslar yaxshi xizmat ko‘rsatadi.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Bola bilan borish mumkinmi?</button>
+                    <div class="faq-answer">Albatta, parklar, bog‘lar va ko‘ngilochar joylar oilaviy sayohat uchun mos.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

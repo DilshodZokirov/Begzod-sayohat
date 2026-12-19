@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bog'lanish — my.tourist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="stayl.css">
+</head>
+
+<body>
+
+    <div class="page-shell contact-page">
+
+        <header class="topbar">
+            <a href="index.html" class="brand">
+                my<span>.tourist</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="yordam.html">Biz haqimizda</a>
+                <a href="index.html#marshrut">Marshrutlar</a>
+            </nav>
+        </header>
+
+        <main class="contact-main">
+
+            <section class="contact-card">
+
+                <div class="contact-intro">
+
+                    <p class="eyebrow">BOG'LANISH</p>
+
+                    <h1>
+                        Sayohat bo'yicha savollar yoki
+                        investor takliflaringizni
+                        yuboring
+                    </h1>
+
+                    <p>
+                        Biz sizning murojaatingizni tezkorlik bilan
+                        ko'rib chiqamiz.
+                    </p>
+
+                    <p>
+                        Ma'lumotlaringizni qoldiring,
+                        biz tez orada siz bilan bog'lanamiz.
+                    </p>
+
+                </div>
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="form-row">
+
+                        <label>
+                            Ismingiz
+                            <input id="name" name="Ismingiz" type="text" placeholder="Ismingiz..." required>
+                        </label>
+
+                        <label>
+                            Telefon
+                            <input id="phone" name="Telefon" type="tel" placeholder="+998..." required>
+                        </label>
+                    </div>
+
+                    <label>
+                        Email
+
+                        <input id="email" name="Email" type="email" placeholder="email@example.com" required>
+                    </label>
+
+                    <label>
+                        Mavzu
+
+                        <input id="subject" name="Mavzu" type="text" placeholder="Masalan: investor taklifi" required>
+                    </label>
+
+                    <label>
+                        Xabar
+
+                        <textarea id="message" name="Xabar" rows="6"
+                            placeholder="Sizning savolingiz yoki taklifingiz..." required></textarea>
+                    </label>
+
+                    <button type="submit" class="btn btn-primary">
+                        Yuborish
+                    </button>
+
+                    <p id="formMessage" class="form-message"></p>
+
+                </form>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="account.js"></script>
+    <script src="boglanish.js"></script>
+
+</body>
+
+</html>
