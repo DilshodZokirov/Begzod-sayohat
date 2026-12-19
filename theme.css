@@ -1,0 +1,102 @@
+/* Shared light / dark theme for every my.tourist page */
+body {
+  transition: background 0.28s ease, color 0.28s ease;
+}
+body.dark {
+  --bg: #0b1220;
+  --bg-deep: #111c2e;
+  --surface: #172337;
+  --surface-strong: #1e2d43;
+  --text: #edf4ff;
+  --muted: #b2c1d4;
+  --border: rgba(190, 210, 235, .16);
+  --paper-1: #0b1220;
+  --paper-2: #111c2e;
+  --card: #172337;
+  --line: rgba(190, 210, 235, .16);
+  color-scheme: dark;
+  background: #0b1220 !important;
+  color: #edf4ff !important;
+}
+body.dark .page-shell,
+body.dark .container,
+body.dark main,
+body.dark .contact-main {
+  color: #edf4ff;
+}
+body.dark .topbar,
+body.dark .top-nav,
+body.dark .contact-card,
+body.dark .about,
+body.dark .section,
+body.dark .card,
+body.dark .review-card,
+body.dark .benefit-item,
+body.dark .auth-dialog,
+body.dark .profile-list,
+body.dark .admin-panel {
+  background-color: #172337;
+  color: #edf4ff;
+  border-color: rgba(190, 210, 235, .16);
+}
+body.dark h1, body.dark h2, body.dark h3, body.dark h4,
+body.dark p, body.dark label, body.dark li,
+body.dark .brand, body.dark .nav-links a,
+body.dark .top-nav a {
+  color: #edf4ff;
+}
+body.dark input, body.dark textarea, body.dark select {
+  background: #0f1a2b;
+  color: #edf4ff;
+  border-color: #3a4b63;
+}
+body.dark input::placeholder, body.dark textarea::placeholder {
+  color: #93a5bc;
+}
+body.dark .hero,
+body.dark .contact-intro,
+body.dark .auth-overlay,
+body.dark .modal-overlay {
+  color: #edf4ff;
+}
+body.dark .hero:not(.hero-card),
+body.dark .section-heading,
+body.dark .footer,
+body.dark .choose-main {
+  color: #edf4ff;
+}
+body.dark a:not(.btn):not(.hero-btn):not(.auth-button):not(.auth-submit) {
+  color: #a9caff;
+}
+.theme-toggle,
+#siteThemeToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border: 1px solid rgba(120, 140, 165, .35);
+  border-radius: 50%;
+  background: rgba(255,255,255,.88);
+  color: #172337;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(0,0,0,.12);
+  transition: transform .2s ease, background .25s ease;
+}
+.theme-toggle:hover, #siteThemeToggle:hover { transform: translateY(-2px) rotate(12deg); }
+body.dark .theme-toggle, body.dark #siteThemeToggle {
+  background: #24364e;
+  color: #fff;
+  border-color: #526780;
+}
+#siteThemeToggle {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 99999;
+}
+@media (prefers-reduced-motion: reduce) {
+  body, .theme-toggle, #siteThemeToggle { transition: none !important; }
+}
